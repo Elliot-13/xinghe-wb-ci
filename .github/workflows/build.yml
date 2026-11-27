@@ -73,7 +73,7 @@ jobs:
         run: |
           cat patches/overrides.css >> upstream/app/globals.css
           grep -c "backdrop-blur" upstream/app/globals.css
-          grep -c "html.light" upstream/app/globals.css
+          grep -c "padding-bottom" upstream/app/globals.css
 
       - name: 新班级从空数据起步（不留演示档案）
         run: |
